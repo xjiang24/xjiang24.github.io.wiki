@@ -1,1 +1,1 @@
-![](77a7378657dc467a4da37f2a4f1d1312)Welcome to the xjiang24.github.io wiki!
+![](https://www.google.com/search?q=how+to+insert+background+image+in+html&espv=2&biw=1422&bih=684&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj92aGqouLQAhXJ7iYKHfIVCU8Q_AUIBygC#tbm=isch&q=beautiful+landscapes&imgrc=oCC_KsihUg2EpM%3A)Welcome to the xjiang24.github.io wiki!
